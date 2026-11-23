@@ -137,15 +137,15 @@
 
       <section id="policy-ko" class="policy-language" lang="ko">
       <h1>토닥루틴 개인정보 처리방침</h1>
-      <p class="updated">최종 수정일: 2026-09-05</p>
+      <p class="updated">최종 수정일: 2026-11-23</p>
 
       <div class="highlight">
-        <strong>요약:</strong> 육아 기록은 <strong>회원가입 없음 · 우리 서버로 안 보냄 ·
-        앱에는 인터넷 권한조차 없음</strong>을 원칙으로 합니다. 입력하신 기록은 사용자의
-        기기(앱) 또는 브라우저(웹) 안에만 저장되며, 개발자를 포함한 제3자는 이 데이터를
-        전송받거나 열람할 수 없습니다. 다만 웹 도우미에서 <strong>업데이트 알림·테스터
-        신청을 위해 이메일을 직접 남기시는 경우에 한해</strong>, 그 이메일은 개발자에게
-        전달됩니다(아래 B-2항).
+        <strong>요약:</strong> 육아 기록은 <strong>회원가입 없음 · 기본은 내 폰에만 저장 ·
+        가족 공유는 켤 때만</strong>을 원칙으로 합니다. 입력하신 기록은 기본적으로 사용자의
+        기기(앱) 또는 브라우저(웹) 안에만 저장됩니다. <strong>가족 공유를 직접 켠 경우에
+        한해</strong> 기록과 아기 프로필이 Google Firebase(서울 리전)에 저장되어 같은 가족
+        코드로 연결된 기기끼리 주고받습니다(아래 A-6항). 웹 도우미에서 업데이트 알림·테스터
+        신청을 위해 이메일을 직접 남기시는 경우 그 이메일은 개발자에게 전달됩니다(아래 B-2항).
       </div>
 
       <h2>0. 이 방침이 적용되는 서비스</h2>
@@ -155,7 +155,9 @@
         <h3>A. 토닥루틴 <span class="tag">안드로이드 앱</span></h3>
         <p>
           패키지명 <code>com.kkanbi.todakroutine</code>. 수유·수면·기저귀·투약 등을
-          기록하는 앱으로, 기록은 기기 안에만 저장됩니다.
+          기록하는 앱으로, 기록은 기본적으로 기기 안에만 저장됩니다. 가족 공유를 켠 가족이
+          아이폰 등에서 쓰는 <strong>가족 웹앱</strong>(<code>todak-routine-3549.web.app</code>)도
+          이 A항을 따릅니다.
         </p>
         <h3>B. 토닥루틴도우미 <span class="tag">웹 서비스</span></h3>
         <p>
@@ -168,17 +170,17 @@
 
       <h2>A-1. 앱이 수집하는 개인정보</h2>
       <p>
-        토닥루틴 앱은 별도의 서버를 운영하지 않으며, 회원가입이나 로그인 기능이
-        없습니다. 앱에는 인터넷 접속 권한 자체가 없어서(안드로이드 INTERNET 권한
-        미포함), 앱을 사용하는 과정에서 개발자 또는 제3자가 수집·저장·전송받는
-        개인정보는 없습니다.
+        토닥루틴 앱은 회원가입이나 로그인 기능이 없습니다. 가족 공유를 켜지 않으면 앱을
+        사용하는 과정에서 개발자 또는 제3자가 수집·저장·전송받는 개인정보는 없습니다.
+        가족 공유를 켠 경우에만 아래 A-6항의 정보가 Google Firebase에 저장됩니다.
       </p>
 
       <h2>A-2. 기록 데이터(수유·수면·기저귀 등)의 처리</h2>
       <p>
-        사용자가 앱에 입력하는 수유, 수면, 기저귀, 투약 등 육아 기록은 기기 내부의 로컬
-        저장소(Hive)에만 저장됩니다. 앱 자체는 이 데이터를 외부로 전송할 방법이 없고,
-        개발자나 제3자가 이 데이터를 전송받거나 열람하는 일도 없습니다.
+        사용자가 앱에 입력하는 수유, 수면, 기저귀, 투약 등 육아 기록은 기본적으로 기기
+        내부의 로컬 저장소(Hive)에만 저장됩니다. 가족 공유를 켜지 않으면 앱은 이 데이터를
+        외부로 전송하지 않으며, 개발자나 제3자가 이 데이터를 전송받거나 열람하는 일도
+        없습니다.
       </p>
       <p>
         다만 안드로이드 운영체제의 자동 백업 기능(기본 설정)이 켜져 있어, 기기 제조사·
@@ -200,21 +202,46 @@
       <p>
         현재 토닥루틴 앱에는 광고 SDK, 인앱결제, 사용자 행동 분석(analytics) SDK가
         포함되어 있지 않습니다. 따라서 광고 식별자, 사용 패턴 등을 수집하는 제3자
-        SDK도 존재하지 않습니다. 추후 이러한 기능이 추가될 경우, 본 방침을 갱신하고
-        관련 내용을 명확히 안내하겠습니다.
+        SDK도 존재하지 않습니다. 가족 공유에 쓰는 Firebase(인증·데이터베이스)는 A-6항의
+        목적으로만 사용하며, 분석 기능은 쓰지 않습니다. 추후 이러한 기능이 추가될 경우,
+        본 방침을 갱신하고 관련 내용을 명확히 안내하겠습니다.
       </p>
 
       <h2>A-5. 기기 권한</h2>
       <p>
-        홈 화면 위젯 표시, 알림(수유 텀 초과·헬멧 휴식·낮잠 길어짐·깨어있는 시간 초과)
-        발송, 백업 파일 저장을 위해 필요한 최소한의 기기 권한만 사용하며, 이 권한들은
-        모두 기기 내 동작을 위한 것으로 개인정보를 외부로 전송하지 않습니다.
+        홈 화면 위젯 표시, 알림(수유 텀 초과·헬멧 휴식·낮잠 길어짐·깨어있는 시간 초과·
+        평소 수유·잠 시간 알림·주간 점검) 발송, 백업 파일 저장을 위해 필요한 최소한의 기기
+        권한을 사용합니다. 인터넷 접속 권한은 가족 공유 동기화를 위해서만 사용하며, 가족
+        공유를 켜지 않으면 기록을 외부로 보내지 않습니다.
       </p>
       <p>
         아기 프로필 사진을 등록할 때는 안드로이드 표준 사진 선택 도구(포토 피커)를
         사용합니다. 사용자가 직접 고른 사진 1장만 앱이 전달받아 기기 내부에 저장하며,
         갤러리 전체에 접근하는 권한을 요구하지 않고 사진이 외부로 전송되지도 않습니다.
       </p>
+
+      <h2>A-6. 가족 공유(선택 기능) <span class="tag">켤 때만</span></h2>
+      <p>
+        설정에서 가족 공유를 켜고 가족을 만들거나 가족 코드로 참여하면, 같은 가족의 기기끼리
+        기록을 주고받기 위해 아래 정보가 <strong>Google Firebase(Cloud Firestore, 서울
+        리전 asia-northeast3)</strong>에 저장됩니다. 가족 공유를 켜지 않으면 아무것도
+        저장되지 않습니다.
+      </p>
+      <ul>
+        <li><strong>저장 항목</strong>: 육아 기록(수유·수면·기저귀·이유식·투약·목욕·헬멧 등),
+          아기 프로필(이름·생일·성별·키/몸무게 성장 기록·이유식 재료를 처음 먹인 날),
+          헬멧 착용 방식과 목표 시간, 기기별 익명 계정 ID(Firebase 익명 인증), 가족 코드</li>
+        <li><strong>저장하지 않는 항목</strong>: 프로필 사진, 알림·위젯 등 기기별 설정,
+          이름·이메일·전화번호 같은 보호자 정보</li>
+        <li><strong>목적</strong>: 같은 가족 코드로 연결된 기기 사이의 기록 동기화(앱 기능
+          제공). 다른 목적으로 이용하거나 판매·제공하지 않습니다</li>
+        <li><strong>접근</strong>: 보안 규칙으로 해당 가족의 구성원 기기만 읽고 쓸 수 있습니다.
+          전송 구간은 암호화(HTTPS)됩니다</li>
+        <li><strong>보유 기간</strong>: 삭제를 요청하실 때까지. 이 기기에서 "가족에서
+          나가기"를 하면 동기화는 멈추지만, 다른 가족 구성원이 계속 쓰는 기록이라 서버에서
+          자동으로 지우지는 않습니다. 서버 기록 삭제를 원하시면 아래 문의처로 요청해 주시면
+          확인 후 지체 없이 해당 가족의 기록 전체를 삭제합니다</li>
+      </ul>
 
       <h2>B-1. 웹 도우미에 입력한 루틴 정보</h2>
       <p>
@@ -263,22 +290,33 @@
       <h2>C-1. 만 14세 미만 아동의 개인정보</h2>
       <p>
         토닥루틴과 토닥루틴도우미는 부모가 자녀의 육아 기록을 관리하기 위한 도구이며,
-        입력되는 아기 관련 정보(이름, 사진 등)를 포함한 모든 데이터는 위 A-2·B-1항과
-        같이 사용자의 기기·브라우저에만 저장되고 외부로 전송되지 않습니다. 아동으로부터
-        직접 개인정보를 수집하지 않습니다.
+        입력되는 아기 관련 정보(이름, 사진 등)는 위 A-2·B-1항과 같이 기본적으로 사용자의
+        기기·브라우저에만 저장됩니다. 보호자가 가족 공유를 켠 경우에 한해 A-6항의 범위에서
+        아기 이름·생일·성별·성장 기록이 저장되며, 이는 보호자가 직접 입력하고 선택한
+        것입니다. 아동으로부터 직접 개인정보를 수집하지 않습니다.
       </p>
 
       <h2>C-2. 이용자의 권리</h2>
       <p>
         앱과 웹 도우미에 저장된 기록은 사용자의 기기·브라우저 안에 있으므로, 앱 내
         삭제 기능이나 브라우저 사이트 데이터 삭제로 언제든지 직접 지울 수 있습니다.
-        B-2항의 이메일에 대해서는 열람·정정·삭제·처리정지를 아래 문의처로 요청하실 수
-        있으며, 확인 후 지체 없이 처리합니다.
+        A-6항의 가족 공유 서버 기록과 B-2항의 이메일에 대해서는 열람·정정·삭제·처리정지를
+        아래 문의처로 요청하실 수 있으며, 확인 후 지체 없이 처리합니다. 가족 공유 기록 삭제를
+        요청하실 때는 앱 설정 화면에 보이는 가족 코드를 함께 알려주세요.
       </p>
 
       <h2>C-3. 처리 위탁과 국외 이전</h2>
       <p>
-        기기·브라우저에 저장되는 육아 기록은 위탁하거나 국외로 이전하지 않습니다.
+        가족 공유를 켜지 않은 경우 기기·브라우저에 저장되는 육아 기록은 위탁하거나 국외로
+        이전하지 않습니다.
+      </p>
+      <p>
+        가족 공유(A-6항)를 켠 경우, 동기화 서버 운영을 <strong>Google LLC(Google Firebase)</strong>에
+        위탁합니다. 데이터는 대한민국 서울 리전(asia-northeast3)에 저장되며, Google LLC는 Google
+        Cloud 약관에 따라 이 데이터를 처리합니다. 위탁 업무는 가족 간 기록 동기화이며 보유 기간은
+        A-6항과 같습니다.
+      </p>
+      <p>
         B-2항의 이메일에 한해 아래와 같이 국외 사업자의 서비스를 이용합니다.
       </p>
       <ul>
@@ -301,8 +339,10 @@
         최소한으로 유지합니다.
       </p>
       <p>
-        앱과 웹 도우미의 육아 기록은 사용자의 기기·브라우저에만 있으므로, 기기의 잠금
-        설정과 계정 보안이 곧 그 데이터의 보호 수단이 됩니다.
+        앱과 웹 도우미의 육아 기록은 기본적으로 사용자의 기기·브라우저에만 있으므로, 기기의
+        잠금 설정과 계정 보안이 곧 그 데이터의 보호 수단이 됩니다. 가족 공유 기록은 전송
+        구간 암호화와 가족 구성원만 접근할 수 있는 보안 규칙으로 보호하며, 가족 코드는 가족
+        밖의 사람에게 알려주지 않도록 주의해 주세요.
       </p>
 
       <h2>C-5. 권익침해 구제 방법</h2>
@@ -318,9 +358,14 @@
 
       <h2>C-6. 개인정보 처리방침 변경</h2>
       <p>
-        서버 연동 백업, 로그인, 가족 공유 동기화 등 새로운 기능이 추가되어 데이터 처리
-        방식이 바뀌는 경우, 본 페이지를 통해 변경 사항을 안내하고 방침을 갱신합니다.
-        변경된 방침은 이 페이지에 게시한 날부터 적용됩니다.
+        서버 연동 백업, 로그인 등 새로운 기능이 추가되어 데이터 처리 방식이 바뀌는 경우,
+        본 페이지를 통해 변경 사항을 안내하고 방침을 갱신합니다. 변경된 방침은 이 페이지에
+        게시한 날부터 적용됩니다.
+      </p>
+      <p>
+        2026-11-23 변경: 선택 기능인 가족 공유(A-6항)와 가족 웹앱을 추가하면서 요약, A-1·A-2·
+        A-4·A-5, C-1~C-4항을 고쳤습니다. 이전 방침의 "앱에는 인터넷 권한이 없음"은 이번
+        업데이트부터 해당하지 않습니다.
       </p>
 
       <h2>C-7. 문의처 / 개인정보 보호책임자</h2>
@@ -335,7 +380,7 @@
       </p>
 
       <h2>C-8. 시행일</h2>
-      <p>본 개인정보 처리방침은 2026-09-05부터 시행됩니다.</p>
+      <p>본 개인정보 처리방침은 2026-11-23부터 시행됩니다. (이전 방침: 2026-09-05 시행)</p>
 
       <footer>
         <p>토닥루틴(com.kkanbi.todakroutine) · 토닥루틴도우미</p>
@@ -344,34 +389,35 @@
 
       <section id="policy-en" class="policy-language" lang="en" hidden>
         <h1>Todak Routine Privacy Policy</h1>
-        <p class="updated">Last updated: September 5, 2026</p>
+        <p class="updated">Last updated: November 23, 2026</p>
 
         <div class="highlight">
-          <strong>Summary:</strong> Todak Routine does not require an account, does not send baby-care
-          records to a developer-operated server, and does not request Android's INTERNET permission.
-          Records stay on your device unless you choose to export them or Android backs them up to your
-          own Google account.
+          <strong>Summary:</strong> Todak Routine does not require an account. Records stay on your
+          device by default. Only if you turn on family sharing are your records and baby profile stored
+          in Google Firebase (Seoul region) and exchanged between the devices linked by your family code.
         </div>
 
         <h2>1. Scope</h2>
         <p>
           This English policy applies to the Todak Routine Android app, package name
-          <code>com.kkanbi.todakroutine</code>. The Korean section above also covers the separate,
-          Korean-language Todak Routine Helper website.
+          <code>com.kkanbi.todakroutine</code>, and to the family web app
+          (<code>todak-routine-3549.web.app</code>) that family members can use on an iPhone or other
+          device. The Korean section above also covers the separate, Korean-language Todak Routine
+          Helper website.
         </p>
 
         <h2>2. Information collected by the developer</h2>
         <p>
-          The app has no registration or login and does not operate a developer server for user data.
-          It does not include Android's INTERNET permission. The developer therefore does not collect,
-          receive, or view personal information or baby-care records through the app.
+          The app has no registration or login. If you do not turn on family sharing, the developer does
+          not collect, receive, or view personal information or baby-care records through the app. If you
+          turn on family sharing, the information described in section 4 is stored in Google Firebase.
         </p>
 
         <h2>3. Baby-care records</h2>
         <p>
           Feeding, sleep, diaper, solid-food, medicine, bath, cranial-helmet, baby-profile, and settings
-          data entered in the app are stored locally on your device. The app does not transmit this data
-          to the developer or another third party.
+          data entered in the app are stored locally on your device by default. Without family sharing, the
+          app does not transmit this data to the developer or another third party.
         </p>
         <p>
           If Android backup is enabled, the operating system may encrypt and back up app data to your own
@@ -379,7 +425,32 @@
           help restore data after a phone change or reset. The developer cannot access this backup.
         </p>
 
-        <h2>4. Export, backup, and sharing</h2>
+        <h2>4. Family sharing (optional)</h2>
+        <p>
+          When you turn on family sharing in Settings and create or join a family, the following is stored
+          in <strong>Google Firebase (Cloud Firestore, Seoul region asia-northeast3)</strong> so that devices
+          in the same family can sync. Nothing is stored if you do not turn it on.
+        </p>
+        <ul>
+          <li><strong>Stored</strong>: baby-care records; the baby profile (name, date of birth, sex, growth
+            measurements, first-tried dates for solid-food ingredients); helmet wear mode and target; an
+            anonymous account ID for each device (Firebase anonymous authentication); and the family code.</li>
+          <li><strong>Not stored</strong>: profile photos, device settings such as reminders and widgets, and
+            caregiver details such as name, email, or phone number.</li>
+          <li><strong>Purpose</strong>: syncing records between devices linked by the same family code. The
+            data is not used for anything else, sold, or shared.</li>
+          <li><strong>Access</strong>: security rules allow only devices in that family to read and write its
+            data. Data is encrypted in transit (HTTPS).</li>
+          <li><strong>Retention</strong>: until you ask us to delete it. "Leave family" stops syncing on that
+            device but does not delete the server copy, because other family members may still use it. To
+            delete a family's server data, email us with the family code shown in Settings and we will
+            delete it promptly.</li>
+        </ul>
+        <p>
+          Google LLC processes this data on the developer's behalf under the Google Cloud terms.
+        </p>
+
+        <h2>5. Export, backup, and sharing</h2>
         <p>
           You can export records as JSON or CSV files. The app can also keep the latest automatic JSON
           backup in the Downloads folder. These files are created on your device. You decide where to
@@ -387,67 +458,72 @@
           them.
         </p>
 
-        <h2>5. Photos and device permissions</h2>
+        <h2>6. Photos and device permissions</h2>
         <p>
           When you choose a baby profile photo, the app uses Android's system photo picker. The app
           receives only the photo you select, stores it locally, does not request access to your entire
-          gallery, and does not upload the photo.
+          gallery, and does not upload the photo, even with family sharing on.
         </p>
         <p>
-          The app uses only the permissions and operating-system capabilities needed for local features,
-          including home-screen widgets, reminders, and backup-file storage. These features do not send
-          personal information to the developer.
+          The app uses the permissions needed for home-screen widgets, reminders, and backup-file storage.
+          Internet access is used only for family sharing; without it, records are not sent anywhere.
         </p>
 
-        <h2>6. Advertising, purchases, and analytics</h2>
+        <h2>7. Advertising, purchases, and analytics</h2>
         <p>
           The current app contains no advertising SDK, in-app purchase, or user-behavior analytics SDK.
-          If a future version changes how data is processed, this policy will be updated before or when
-          the change takes effect.
+          Firebase (authentication and database) is used only for family sharing, not for analytics. If a
+          future version changes how data is processed, this policy will be updated before or when the
+          change takes effect.
         </p>
 
-        <h2>7. Children's information</h2>
+        <h2>8. Children's information</h2>
         <p>
           Todak Routine is a tool for parents and caregivers, not a service directed to children. Baby
-          information entered by a caregiver stays on the device as described above. The developer does
-          not knowingly collect personal information directly from children through the app.
+          information entered by a caregiver stays on the device by default; with family sharing turned on
+          by the caregiver, it is stored as described in section 4. The developer does not knowingly
+          collect personal information directly from children.
         </p>
 
-        <h2>8. Your choices and deletion</h2>
+        <h2>9. Your choices and deletion</h2>
         <p>
           You can edit or delete individual records in the app. Uninstalling the app removes its local
           data from the device, although an Android backup may remain in your own Google account until
           you manage or delete it through your Google or device backup settings. Exported files remain
-          wherever you chose to save them and must be deleted there separately.
+          wherever you chose to save them and must be deleted there separately. Family-sharing data on
+          the server can be deleted on request (section 4).
         </p>
 
-        <h2>9. Security</h2>
+        <h2>10. Security</h2>
         <p>
-          Because records are kept on your device, your device lock, Google account security, and safe
-          handling of exported backup files are the main protections for this data.
+          Records kept on your device are protected mainly by your device lock, Google account security,
+          and safe handling of exported backup files. Family-sharing data is protected by encryption in
+          transit and by rules that limit access to family members. Please do not share your family code
+          outside your family.
         </p>
 
-        <h2>10. Changes to this policy</h2>
+        <h2>11. Changes to this policy</h2>
         <p>
-          This page will be updated if features such as server-based backup, login, family sharing,
-          advertising, purchases, or analytics change how data is handled. The updated policy applies
-          from the date shown at the top of this section.
+          This page will be updated if features such as server-based backup, login, advertising,
+          purchases, or analytics change how data is handled. The updated policy applies from the date
+          shown at the top of this section. November 23, 2026: added optional family sharing and the
+          family web app; the earlier statement that the app has no INTERNET permission no longer applies.
         </p>
 
-        <h2>11. Contact</h2>
+        <h2>12. Contact</h2>
         <p>
           Todak Routine is developed and operated by an independent developer. For privacy questions or
           requests, contact:<br />
           <a href="mailto:kkanddabia+todak@gmail.com">kkanddabia+todak@gmail.com</a>
         </p>
 
-        <h2>12. Effective date</h2>
-        <p>This English privacy policy is effective from September 5, 2026.</p>
+        <h2>13. Effective date</h2>
+        <p>This English privacy policy is effective from November 23, 2026 (previous version: September 5, 2026).</p>
 
         <footer>
           <p>Todak Routine (com.kkanbi.todakroutine)</p>
         </footer>
-      </section>
+</section>
     </main>
 
     <script>
