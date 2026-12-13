@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff9ef">
+  <meta name="description" content="깐비가 직접 써보고 추천하는 육아·생활용품과 먹거리. 등급과 장단점, 사용 기준을 한눈에 확인하세요.">
+  <link rel="canonical" href="https://kkanbi.github.io/html-proto/kkanbi-picks/">
+  <meta property="og:title" content="깐비의 작은 추천 선반">
+  <meta property="og:description" content="써보고, 또 사고, 남겨둔 것들. 직접 써본 추천템을 모았어요.">
+  <meta property="og:url" content="https://kkanbi.github.io/html-proto/kkanbi-picks/">
+  <meta property="og:type" content="website">
+  <title>깐비의 작은 추천 선반</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="products.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead"><a href="#" aria-label="처음으로">kkanbi<span class="little-flower" aria-hidden="true">✿</span></a><span>생활실험실의 작은 선반</span></header>
+    <main>
+      <section class="hero" aria-labelledby="title">
+        <div class="hero-copy"><span class="eyebrow">써보고, 또 사고, 남겨둔 것들</span><h1 id="title">깐비의 작은<br><span>추천 선반</span><i aria-hidden="true">✳</i></h1><p>영상 속 그 물건, 여기 있어요.<br>우리 집에서 써본 것들을 모아두었어요.</p></div>
+        <div class="mascot"><span class="speech">구경하고 가요 ♡</span><img src="assets/kkanbi.png" width="125" height="165" alt="웃고 있는 깐비 캐릭터"><div class="shelf" aria-hidden="true"></div></div>
+        <div class="hero-bottom"><span>직접 써본 것만</span><span>솔직한 한 줄 후기</span><span>내 취향 한 스푼</span></div>
+      </section>
+      <aside class="disclosure"><span aria-hidden="true">ⓘ</span><p>구매 링크 안내<br><span>이 포스팅은 네이버 쇼핑 커넥트 활동의 일환으로, 판매 발생 시 일정액의 수수료를 제공받습니다.</span><span>쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</span><span class="price-note">쿠팡·네이버 가격을 비교해서 더 저렴한 곳의 링크를 올려둘게요.</span></p></aside>
+
+      <section class="catalog" aria-labelledby="catalog-title">
+        <div class="section-title"><div><span class="eyebrow">KKANBI’S PICKS</span><h2 id="catalog-title">뭐 찾고 있었어요?</h2></div><span class="small-note">하나씩 채우는 중 <i aria-hidden="true">↙</i></span></div>
+<fieldset class="category-tabs"><legend class="sr-only">물건 종류</legend><input type="radio" name="shelf-group" id="group-all" value="all" checked><label for="group-all">전체</label><input type="radio" name="shelf-group" id="group-toys" value="toys" ><label for="group-toys">장난감</label><input type="radio" name="shelf-group" id="group-household" value="household" ><label for="group-household">생활용품</label><input type="radio" name="shelf-group" id="group-clothing" value="clothing" ><label for="group-clothing">옷</label><input type="radio" name="shelf-group" id="group-food" value="food" ><label for="group-food">먹거리</label></fieldset>
+        <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.5"></circle><path d="m15 15 5 5"></path></svg><input id="search" type="search" placeholder="제품 이름으로 찾아보세요" aria-label="제품 이름 검색" autocomplete="off"><kbd aria-hidden="true">찾기</kbd></label>
+        <div class="filters" role="group" aria-label="추천템 분류"><button type="button" class="active" data-filter="all" aria-pressed="true">전체 보기</button><button type="button" data-filter="repeat" aria-pressed="false">↻ N차 구매템</button><button type="button" data-filter="recommend" aria-pressed="false">♡ 써보고 추천템</button></div>
+        <div class="results-heading"><span id="result-label">우리 집 추천 선반</span><span id="count" aria-live="polite"></span></div>
+        <p class="table-hint">상품 하나를 한 줄에 · 폰에서는 표를 옆으로 밀어보세요 ↔</p><div class="table-scroll" role="region" aria-label="추천템 비교표, 좌우로 스크롤" tabindex="0"><table class="product-table"><caption class="sr-only">상품별 등급, 추천 대상, 장점, 단점, 아기 테스트 기준과 구매 링크</caption><thead><tr><th scope="col">상품명</th><th scope="col">등급</th><th scope="col">이런 분께 추천</th><th scope="col">장점</th><th scope="col">단점</th><th scope="col">테스트 기준 (아기)</th><th scope="col">구매 링크</th></tr></thead><tbody id="products"></tbody></table></div>
+        <div id="empty" class="empty" hidden><span aria-hidden="true">⌕</span><h3>아직 선반에 없어요</h3><p id="empty-text">다른 이름으로 찾아볼까요?</p><button id="reset" type="button">전체 선반 보기</button></div>
+      </section>
+<details class="grade-guide"><summary>추천 기준이 궁금하다면? <span aria-hidden="true">＋</span></summary><div class="grade-content">
+<span class="eyebrow">깐비의 기준 = 내가 다시 살까?</span><h2 id="grade-title">등급은 이렇게 매겨요</h2><dl>
+<div><dt class="grade grade-5">●●●●● 강추</dt><dd>한 달 이상 써보고, 다시 사도 이걸 고를 마음.<span>꾸준히 손이 가고, 지인에게 선물로 사줄 만큼 좋아요.</span></dd></div>
+<div><dt class="grade grade-4">●●●●○ 추천</dt><dd>괜찮고 사소한 단점은 있어요.<span>꾸준히 잘 쓰고 있어요.</span></dd></div>
+<div><dt class="grade grade-3">●●●○○ 무난무난</dt><dd>비슷한 다른 걸 사도 될 듯해요.<span>가끔 쓰지만, 꼭 이 제품일 필요는 없어요.</span></dd></div>
+<div><dt class="grade grade-2">●●○○○ 미묘쓰</dt><dd>장점보다 단점이 커요.<span>처음 잠깐 쓰고, 손이 잘 안 가요.</span></dd></div>
+<div><dt class="grade grade-1">●○○○○ 비추</dt><dd>돈이 아까워요.<span>거의 쓰지 않거나, 금방 망가지거나, 위험해요.</span></dd></div>
+</dl><p>우리 집에서 직접 써본 기준이에요. 사용 기간·사용 상황을 함께 봐주세요. 아기가 쓰는 물건은 당시 월령과 반응도 적어요.</p></div></details>
+      <section class="note"><span class="note-flower" aria-hidden="true">✿</span><div><h2>많이보다, 오래 쓰는 것.</h2><p>물건은 한 달 이상 써보고,<br>먹거리는 직접 먹어본 뒤에 추천해요.<br>좋았던 점도, 아쉬웠던 점도 솔직하게.</p></div><span class="note-sign">깐비 드림 ♡</span></section>
+      <a class="blog" href="https://blog.naver.com/creator_kkanbi" target="_blank" rel="noopener noreferrer"><span><small>조금 더 자세한 이야기는</small><strong>생활실험실 블로그에서</strong></span><span aria-hidden="true">↗</span></a>
+    </main>
+    <footer><span class="footer-brand">kkanbi ✿</span><p>육아는 편하게, 남는 시간엔 창작.</p><small>© 깐비의 생활실험실</small></footer>
+  </div>
+</body>
+</html>
